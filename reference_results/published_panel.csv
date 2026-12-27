@@ -1,0 +1,13 @@
+rank,feature,description
+1,scalp_bl_theta_Fp2,Baseline Fp2 theta
+2,scalp_bl_alpha2_P8,Baseline P8 alpha2
+3,scalp_bl_alpha1_Fp2,Baseline Fp2 alpha1
+4,source_bl_alpha1_R_BA25,Right subcallosal gyrus
+5,madrs_w1_06,Concentration difficulty
+6,scalp_w1_theta_P8,Week 1 P8 theta
+7,source_w1_alpha1_L_BA21,Left middle temporal gyrus
+8,source_w1_alpha1_L_BA41,Left transverse temporal gyrus
+9,scalp_w1_delta_P8,Week 1 P8 delta
+10,madrs_change_02,"Reported sadness, week 1 minus baseline"
+11,scalp_bl_alpha1_Fp1,Baseline Fp1 alpha1
+12,source_w1_theta_L_BA41,Left transverse temporal gyrus

@@ -1,0 +1,4 @@
+group,n,male,age_mean,age_sd,baseline_mean,baseline_sd,week1_mean,week1_sd,week12_mean,week12_sd,change1_mean,change1_sd,change12_mean,change12_sd
+all,51,24,40.2,11.8,30.6,5.2,26.2,8.7,15.9,12.5,-13.7,27.5,-48.8,37.9
+responders,27,12,35.9,11.3,29.6,4.5,22.7,7.9,6.2,5.2,,24.6,-79.0,17.0
+nonresponders,24,11,45,10.6,31.6,5.8,30.2,7.9,26.8,8.6,-3.1,27.1,-14.9,22.9

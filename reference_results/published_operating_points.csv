@@ -1,0 +1,3 @@
+experiment,sensitivity,specificity,ppv,npv,accuracy
+D,0.77,0.99,0.99,0.81,0.88
+E,0.65,0.99,0.98,0.74,0.78
