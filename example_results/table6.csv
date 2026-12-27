@@ -1,0 +1,13 @@
+origin,feature,eligible,selected,importance_sum,mean_importance,frequency,published_rank
+SYNTHETIC,madrs_w1_total,10,9,0.17968295,0.017968295,0.9,
+SYNTHETIC,madrs_change_total,10,10,0.170396,0.0170396,1,
+SYNTHETIC,madrs_w1_10,10,7,0.1502896,0.01502896,0.7,
+SYNTHETIC,madrs_w1_05,10,8,0.14803716,0.014803716,0.8,
+SYNTHETIC,source_w1_delta_R_Synthetic0,10,8,0.13812078,0.013812078,0.8,
+SYNTHETIC,source_w1_beta_R_Synthetic32,10,6,0.13403318,0.013403318,0.6,
+SYNTHETIC,source_w1_alpha1_R_BA25,10,6,0.11842456,0.011842456,0.6,
+SYNTHETIC,source_bl_delta_R_BA25,9,6,0.11138508,0.011138508,0.6,
+SYNTHETIC,source_bl_theta_L_Synthetic22,10,7,0.11065283,0.011065283,0.7,
+SYNTHETIC,source_w1_theta_R_Synthetic32,10,7,0.11006657,0.011006657,0.7,
+SYNTHETIC,source_bl_beta_R_Synthetic12,10,5,0.10616325,0.010616325,0.5,
+SYNTHETIC,source_bl_delta_L_Synthetic12,10,5,0.1041763,0.01041763,0.5,

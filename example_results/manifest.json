@@ -1,0 +1,168 @@
+{
+  "origin": "SYNTHETIC",
+  "config": {
+    "seed": 42,
+    "folds": 10,
+    "data": {
+      "counts": [
+        27,
+        24
+      ],
+      "male": 24,
+      "age": [
+        40.2,
+        11.8
+      ],
+      "baseline": [
+        30.6,
+        5.2
+      ],
+      "week1": [
+        26.2,
+        8.7
+      ],
+      "signal": 0.55,
+      "total_change": true,
+      "average_cordance": true
+    },
+    "selection": {
+      "trees": 100,
+      "thresholds": {
+        "A": 0.01,
+        "B": 0.02,
+        "C": 0.02,
+        "E": 0.01
+      }
+    },
+    "kpca": {
+      "components": 10,
+      "gamma": null
+    },
+    "models": {
+      "RF": {
+        "n_estimators": 100,
+        "max_depth": 5,
+        "max_features": "sqrt",
+        "criterion": "gini",
+        "min_impurity_decrease": 0.0,
+        "bootstrap": true
+      },
+      "AdaBoost": {
+        "n_estimators": 50,
+        "learning_rate": 1.0
+      },
+      "SVM": {
+        "C": 1.0,
+        "kernel": "rbf",
+        "gamma": "scale"
+      },
+      "CART": {
+        "max_depth": 5,
+        "max_features": "sqrt",
+        "criterion": "gini"
+      },
+      "MLP": {
+        "hidden_layer_sizes": [
+          16
+        ],
+        "activation": "relu",
+        "solver": "adam",
+        "learning_rate_init": 0.001,
+        "batch_size": 16,
+        "max_iter": 1000,
+        "tol": 0.0001,
+        "alpha": 0.0001
+      },
+      "GNB": {
+        "var_smoothing": 1e-09
+      }
+    },
+    "calibration_folds": 5,
+    "tree_sweep": [
+      10,
+      50,
+      100,
+      500
+    ],
+    "threshold": 0.5,
+    "roc_points": 100
+  },
+  "sweep": false,
+  "python": "3.12.16",
+  "sklearn": "1.8.0",
+  "input_hash": "33c3cef5beb31a867ace8d101ba9046a",
+  "code_hash": "9409189514c1d9714328cb34b6021d25474b666fcb6278de6f72ce739083b8b1",
+  "test_ids": [
+    [
+      "SYN009",
+      "SYN010",
+      "SYN012",
+      "SYN023",
+      "SYN024",
+      "SYN029"
+    ],
+    [
+      "SYN011",
+      "SYN022",
+      "SYN027",
+      "SYN032",
+      "SYN034"
+    ],
+    [
+      "SYN000",
+      "SYN007",
+      "SYN019",
+      "SYN043",
+      "SYN050"
+    ],
+    [
+      "SYN003",
+      "SYN015",
+      "SYN016",
+      "SYN017",
+      "SYN044"
+    ],
+    [
+      "SYN002",
+      "SYN021",
+      "SYN030",
+      "SYN037",
+      "SYN049"
+    ],
+    [
+      "SYN005",
+      "SYN014",
+      "SYN031",
+      "SYN033",
+      "SYN046"
+    ],
+    [
+      "SYN004",
+      "SYN008",
+      "SYN036",
+      "SYN038",
+      "SYN040"
+    ],
+    [
+      "SYN001",
+      "SYN013",
+      "SYN018",
+      "SYN028",
+      "SYN048"
+    ],
+    [
+      "SYN020",
+      "SYN025",
+      "SYN026",
+      "SYN041",
+      "SYN045"
+    ],
+    [
+      "SYN006",
+      "SYN035",
+      "SYN039",
+      "SYN042",
+      "SYN047"
+    ]
+  ]
+}
