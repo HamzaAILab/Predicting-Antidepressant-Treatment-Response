@@ -1,0 +1,5 @@
+Verified 4,284 predictions across 84 configurations and 51 synthetic IDs.
+All ground-truth labels in the prediction file match the outcome file.
+MLP fits reaching iteration limit: 118 of 140
+Total convergence warnings: 117
+Fallback flags: 0

@@ -1,0 +1,9 @@
+test_all_models (__main__.Dashboard.test_all_models) ... ok
+test_paper_and_run (__main__.Dashboard.test_paper_and_run) ... 2026-12-27 09:03:36.785 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_reference_run (__main__.Dashboard.test_reference_run) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 44.951s
+
+OK
