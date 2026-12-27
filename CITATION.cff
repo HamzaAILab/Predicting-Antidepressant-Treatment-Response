@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the original research article."
+title: Predicting Antidepressant Treatment Response
+authors:
+  - family-names: Ibrahim
+    given-names: Mohamed Hamza
+repository-code: https://github.com/HamzaAILab/Predicting-Antidepressant-Treatment-Response
+preferred-citation:
+  type: article
+  title: Leveraging Machine Learning Approaches for Predicting Antidepressant Treatment Response Using Electroencephalography (EEG) and Clinical Data
+  authors:
+    - {family-names: Jaworska, given-names: Natalia}
+    - {family-names: de la Salle, given-names: Sara}
+    - {family-names: Ibrahim, given-names: Mohamed-Hamza}
+    - {family-names: Blier, given-names: Pierre}
+    - {family-names: Knott, given-names: Verner}
+  journal: Frontiers in Psychiatry
+  year: 2019
+  volume: 9
+  start: 768
+  doi: 10.3389/fpsyt.2018.00768

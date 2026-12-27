@@ -1,0 +1,27 @@
+# Paper settings and proposed assumptions are distinguished in BLUEPRINT.md.
+seed: 42
+folds: 10
+data:
+  counts: [27, 24]
+  male: 24
+  age: [40.2, 11.8]
+  baseline: [30.6, 5.2]
+  week1: [26.2, 8.7]
+  signal: 0.55  # synthetic only, set to zero for a null control
+  total_change: true
+  average_cordance: true
+selection:
+  trees: 100
+  thresholds: {A: 0.01, B: 0.02, C: 0.02, E: 0.01}
+kpca: {components: 10, gamma: null}  # null uses 1 / selected width
+models:
+  RF: {n_estimators: 100, max_depth: 5, max_features: sqrt, criterion: gini, min_impurity_decrease: 0.0, bootstrap: true}
+  AdaBoost: {n_estimators: 50, learning_rate: 1.0}
+  SVM: {C: 1.0, kernel: rbf, gamma: scale}
+  CART: {max_depth: 5, max_features: sqrt, criterion: gini}
+  MLP: {hidden_layer_sizes: [16], activation: relu, solver: adam, learning_rate_init: 0.001, batch_size: 16, max_iter: 1000, tol: 0.0001, alpha: 0.0001}
+  GNB: {var_smoothing: 1.0e-9}
+calibration_folds: 5
+tree_sweep: [10, 50, 100, 500]
+threshold: 0.5
+roc_points: 100

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+*.joblib
+
+.env
+.streamlit/secrets.toml
+*.edf
+*.bdf
+*.vhdr
+*.eeg
+private/
